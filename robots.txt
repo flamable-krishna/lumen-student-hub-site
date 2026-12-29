@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://celebrated-druid-6bddbf.netlify.app/sitemap.xml
+Sitemap: https://flamable-krishna.github.io/lumen-student-hub-site/sitemap.xml
