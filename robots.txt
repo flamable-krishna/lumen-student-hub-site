@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://flamable-krishna.github.io/lumen-student-hub-site/sitemap.xml
+Sitemap: https://lumen-productivity-hub.fly.dev/sitemap.xml
